@@ -1,0 +1,5 @@
+-keepattributes *Annotation*, InnerClasses
+-dontnote kotlinx.serialization.**
+-keep,includedescriptorclasses class hu.rmz.whistscore.**$$serializer { *; }
+-keepclassmembers class hu.rmz.whistscore.** { *** Companion; }
+-keepclasseswithmembers class hu.rmz.whistscore.** { kotlinx.serialization.KSerializer serializer(...); }

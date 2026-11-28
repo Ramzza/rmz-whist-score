@@ -1,0 +1,11 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+dist/
+app/release/
+whist-score-pelda.jpg
+whist-score-pelda.json
